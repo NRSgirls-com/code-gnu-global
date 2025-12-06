@@ -1,5 +1,5 @@
 {
-  "name": "code-gnu-global",
+  "name": "@nrsgirls-com/code-gnu-global",
   "displayName": "C++ Intellisense",
   "description": "C/C++ Intellisense with the help of GNU Global tags",
   "icon": "logo.svg",
@@ -54,6 +54,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/austin-----/code-gnu-global"
+    "url": "https://github.com/NRSgirls-com/code-gnu-global.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }
